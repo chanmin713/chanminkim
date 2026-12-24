@@ -53,7 +53,7 @@ export default function Home() {
         <h2>Organizations</h2>
         <div className="bullet-section">
           <p className="bullet-item"><span className="bullet-mark">•</span><span>Medilux (Healthcare Startup Club) — Medical role <span className="nowrap">(2026-1)</span></span></p>
-          <p className="bullet-item"><span className="bullet-mark">•</span><span>SNU Boxing Club (FOS) — Member <span className="nowrap">(2024 ~ )</span>, Leadership Team <span className="nowrap">(2025)</span>, Vice President <span className="nowrap">(2026-2)</span></span></p>
+          <p className="bullet-item"><span className="bullet-mark">•</span><span>SNU Boxing Club (FOS) — President <span className="nowrap">(2027)</span>, Vice President <span className="nowrap">(2026-2)</span>, Leadership Team <span className="nowrap">(2025)</span>, Member <span className="nowrap">(2024 ~ )</span></span></p>
           <p className="bullet-item"><span className="bullet-mark">•</span><span>SNUAI — Vice President <span className="nowrap">(2025)</span></span></p>
         </div>
 
